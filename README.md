@@ -23,7 +23,7 @@ Prerequisites: Node.js and a MongoDB database (local or MongoDB Atlas).
    ```bash
    npm install
    ```
-2. Create `config.env` in the project root with these variables:
+2. Copy `config.env.example` to `config.env` (gitignored) and fill in these variables:
    `NODE_ENV`, `PORT`, `DATABASE` (MongoDB connection string with a `<db_password>` placeholder), `DATABASE_PASSWORD`,
    `JWT_SECRET`, `JWT_EXPIRES_IN`, `EMAIL_USERNAME`, `EMAIL_PASSWORD`, `EMAIL_HOST`, `EMAIL_PORT`.
 3. Run:
